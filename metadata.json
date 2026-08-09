@@ -1,0 +1,6 @@
+{
+  "name": "VOY Boutique",
+  "description": "High-end luxury fashion boutique website for VOY BOUTIQUE in Bahrain featuring couture collections, verified Google Maps location, interactive gallery, client reviews, and appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
